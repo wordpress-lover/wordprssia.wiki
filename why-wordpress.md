@@ -12,8 +12,11 @@ Although some of the features of WordPress have been mentioned above, below are 
 
 **Being free:** WordPress is a public benefit project and you don't need to spend a single Rial to use it.
  It is a source of free WordPress plugins and templates.
+
 **Ease of use:** with just a few clicks, you can create your favorite site and publish the content you want. WordPress is built to simplify your work. There is a famous saying that says, "If you know how to work with Microsoft Word, you don't need to work with WordPress."
+
 **Flexibility:** Any type of website can be created with WordPress. It doesn't matter if you are a photographer and want to publish your photos on the web or if you are the head of a government! In any case, WordPress can help you.
+
 **The possibility of using different templates:** in the WordPress repository, there are thousands of ready and free themes for you to use, which you can activate each of them with one click and make your website look as you wish; But if none of these templates satisfy you, you can easily upload your own designed template or use websites like Rast China where you can find a variety of WordPress templates from professional WordPress store templates to personal templates. And download the portfolio template.
 
 **Upgradability using plugins:** One of the most important features of WordPress is its support for plugins. There are about 50,000 free plugins in the WordPress repository that you can use to meet your needs. There is a famous saying among WordPress users that says "there is a plugin for this too", but if you can't find the plugin you want in the WordPress repository, you can get the WordPress plugin you want from sites and companies like Rast China (rtl) for a small fee. (rtl-theme.com) where you can download an archive of the best functional WordPress plugins.
